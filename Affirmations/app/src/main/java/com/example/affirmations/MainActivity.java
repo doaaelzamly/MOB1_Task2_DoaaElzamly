@@ -11,19 +11,19 @@ import java.util.ArrayList;
 
 public class MainActivity extends AppCompatActivity {
 
-    private ActivityMainBinding binding;
+    public static ActivityMainBinding mainBinding;
     private final ArrayList<Affirmation> AffirmationList = new ArrayList<>();
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        binding = ActivityMainBinding.inflate(getLayoutInflater());
+        mainBinding = ActivityMainBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
 
         loadData();
 
-        binding.recyclerview.setAdapter(new AffirmationAdapter(this, AffirmationList));
-        binding.recyclerview.setLayoutManager(new LinearLayoutManager(this));
+        mainBinding.recyclerview.setAdapter(new AffirmationAdapter(this, AffirmationList));
+        mainBinding.recyclerview.setLayoutManager(new LinearLayoutManager(this));
     }
 
     private void loadData() {
