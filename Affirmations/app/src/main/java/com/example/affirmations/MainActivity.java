@@ -8,7 +8,6 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import com.example.affirmations.databinding.ActivityMainBinding;
 
 import java.util.ArrayList;
-import java.util.List;
 
 public class MainActivity extends AppCompatActivity {
 
