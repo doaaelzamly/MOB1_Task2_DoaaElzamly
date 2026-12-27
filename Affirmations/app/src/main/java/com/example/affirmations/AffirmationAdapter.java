@@ -16,7 +16,7 @@ public class AffirmationAdapter extends RecyclerView.Adapter<AffirmationAdapter.
     private final ArrayList<Affirmation> AffirmationList;
 
     public AffirmationAdapter(Context context, ArrayList<Affirmation> list) {
-        Context = context;
+        this.context = context;
         AffirmationList = list;
     }
 
